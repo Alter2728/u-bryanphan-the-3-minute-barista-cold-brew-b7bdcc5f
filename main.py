@@ -53,8 +53,9 @@ def main(argv: list[str] | None = None) -> None:
     args = sys.argv[1:] if argv is None else argv
     validate()
     if "--check" in args:
-        # Local gate check only: report length, write nothing.
+        # Local gate check only: report length and the recipe, write nothing.
         print(f"OK: {len(LINE)}/{MAX_CHARS} characters, single line")
+        print(LINE)
         return
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
