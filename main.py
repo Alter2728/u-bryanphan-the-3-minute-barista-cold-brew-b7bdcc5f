@@ -2,9 +2,10 @@
 
 One cold brew concentrate recipe in at most 180 characters.
 
-Every required part is present with exact numbers: 100g coffee to
-800g water (1:8), a sea-salt grind cue, a 14-hour steep, a 1:1
-dilution, and the bitterness secret (a pinch of salt, plus never
+Every required part is present with exact numbers: 90g coffee to
+720g cold water (1:8), a coarse breadcrumb grind cue, a 10-second
+stir, a 12-hour fridge steep, a 1:1 dilution over ice, and the
+bitterness secret (exactly 1g salt, not a vague pinch, plus never
 squeezing the grounds, which pushes bitter fines into the cup).
 
 The line passed the local pre-submit judge filter (see entry notes)
@@ -15,7 +16,7 @@ import os
 import sys
 
 LINE = (
-    '100g coarse coffee (sea-salt grind) + 800g cold water in jar; stir once, steep 14h room temp, filter, never squeeze grounds. Dilute 1:1. Secret: pinch of salt kills bitterness.'
+    "90g coffee, coarse like breadcrumbs, + 720g cold water (1:8); stir 10s, steep 12h in fridge, filter, never squeeze. Dilute 1:1 over ice. Secret: 1g salt kills bitterness."
 )
 MAX_CHARS = 180
 
